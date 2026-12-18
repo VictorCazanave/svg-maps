@@ -1,0 +1,26 @@
+{
+	"name": "@svg-maps/jamaica",
+	"version": "1.0.0",
+	"description": "Map of Jamaica",
+	"main": "index.js",
+	"types": "index.d.ts",
+	"files": [
+		"index.js",
+		"index.d.ts",
+		"jamaica.svg"
+	],
+	"repository": {
+		"type": "git",
+		"url": "https://github.com/VictorCazanave/svg-maps/tree/master/packages/jamaica"
+	},
+	"keywords": [
+		"svg",
+		"map",
+		"jamaica"
+	],
+	"author": "Behon Baker <dev@behonbaker.com>",
+	"publishConfig": {
+		"access": "public"
+	},
+	"license": "CC0-1.0"
+}

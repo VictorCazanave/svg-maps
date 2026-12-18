@@ -25,6 +25,7 @@ A set of SVG maps that can be installed via [npm](https://www.npmjs.com):
 * 🇮🇩 [Indonesia](packages/indonesia)
 * 🇮🇱 [Israel](packages/israel)
 * 🇮🇹 [Italy](packages/italy)
+* 🇯🇲 [Jamaica](packages/jamaica)
 * 🇯🇵 [Japan](packages/japan)
 * 🇰🇪 [Kenya](packages/kenya)
 * 🇲🇽 [Mexico](packages/mexico)
